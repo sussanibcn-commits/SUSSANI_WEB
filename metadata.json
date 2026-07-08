@@ -1,0 +1,6 @@
+{
+  "name": "Som Sussani",
+  "description": "Plataforma de referència per a negocis digitals, eCommerce i emprenedoria a Barcelona. Innovació, tecnologia i creixement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
